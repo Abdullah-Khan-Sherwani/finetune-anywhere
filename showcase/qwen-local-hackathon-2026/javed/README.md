@@ -1,5 +1,7 @@
 # Javed
 
+**Team:** IAT Company
+
 Single-forward-pass product entity matching with a fine-tuned `Qwen/Qwen3.5-0.8B` LoRA adapter.
 
 ## What it does
@@ -150,6 +152,8 @@ Both models scored the exact same `test.jsonl` pair under the same `PromptBuilde
 - Most remaining errors come from subtle variant codes (size, colorway, regional SKU) on the same base product line, or sparse listings missing model identifiers.
 
 ## Team
+
+**IAT Company**
 
 - **Abdullah Khan Sherwani** ([@Abdullah-Khan-Sherwani](https://github.com/Abdullah-Khan-Sherwani))
 - **Saad Inam** ([@saadmemon1](https://github.com/saadmemon1))
